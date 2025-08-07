@@ -1,0 +1,9 @@
+.div-position {
+    margin-top: 5rem;
+    margin-left: 2rem;
+}
+
+.error-message {
+    color: #ff0000;
+    font-size: 25px;
+}

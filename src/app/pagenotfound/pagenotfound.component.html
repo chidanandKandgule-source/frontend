@@ -1,0 +1,15 @@
+
+<div class="div-position" *ngIf="message == 'Invoice not found'">
+<p class="error-message">Error</p>
+<p>
+  Invoice not found. Please contact our Collections Team at
+  <a href="mailto:collections&#64;surveymonkey.com">collections&#64;surveymonkey.com</a>
+  to get an updated payment link.
+</p>
+</div>
+
+<div class="div-position" *ngIf="message != 'Invoice not found'">
+    <p class="error-message">Error</p>
+{{message}}
+</div>
+

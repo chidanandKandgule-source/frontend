@@ -1,0 +1,113 @@
+@font-face {
+  font-family: 'National 2';
+  src: url('./assets/font/national2/National2-Regular.otf') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'National 2';
+  src: url('./assets/font/national2/National2-Bold.otf') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: 'National 2', sans-serif;
+}
+
+:host {
+  font-family: 'National 2', sans-serif;
+}
+
+.national-bold {
+  font-family: 'National 2', sans-serif;
+  font-weight: 700;
+}
+
+.national-regular {
+  font-family: 'National 2', sans-serif;
+}
+
+
+
+
+
+app-checkout div.zpf-container > div.zpf-vertical-pm-container {
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 48%);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom:0px;
+  padding-bottom: 20px;
+  width: 95%;
+  /* border: 1px solid #00d2b9; */
+}
+
+
+@media (max-width: 768px) {
+  app-checkout div.zpf-container > div.zpf-vertical-pm-container {
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 48%);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  width: 95%;
+  min-width: 594px;
+  /* border: 1px solid #00d2b9; */  
+}
+
+  
+}
+
+app-checkout z-hosted-form form {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+@media (max-width: 450px) {
+  app-checkout div.zpf-container > div.zpf-vertical-pm-container {
+        background-color: #ffffff;
+        box-shadow: 0 4px 12px rgb(0 0 0 / 48%);
+        border-radius: 8px;
+        padding: 10px;
+        margin-bottom: 20px;
+        min-width: 594px;
+        width: 95%;
+}
+}
+
+/* app-checkout z-hosted-form form {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 18px;
+  background-color: #ffffff !important;
+} */
+
+/* app-checkout .z-error {
+    color: #2247b1 !important; 
+    font-size: 14px;
+    display: inline-block;
+    line-height: 14px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    transform: translate(0, 48px);
+} */
+
+
+
+
+
+

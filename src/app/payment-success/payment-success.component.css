@@ -1,0 +1,79 @@
+
+
+.modal-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding-top: 10rem;
+  padding-bottom: 10rem;
+}
+
+.modal-card {
+  position: relative;
+  background: #ffffff;
+  padding: 60px 50px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+}
+
+.checkmark-wrapper {
+  margin-bottom: 20px;
+}
+
+.checkmark-circle {
+  width: 80px;
+  height: 80px;
+  background-color: #28c76f;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.checkmark-circle img {
+  width: 40px;
+  height: 40px;
+}
+
+.modal-title {
+  font-size: 22px;
+  margin: 15px 0 10px;
+  color: #1c1c1c;
+}
+
+.modal-message {
+  color: #5a5a5a;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.continue-btn {
+  background-color: #28c76f;
+  color: white;
+  padding: 12px 24px;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.continue-btn:hover {
+  background-color: #20b763;
+}
+
+.close-button {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #999;
+}

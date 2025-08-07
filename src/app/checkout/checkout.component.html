@@ -1,0 +1,80 @@
+
+<app-loader *ngIf="isLoading"></app-loader>
+<div class="checkout-container" *ngIf="invoiceData">
+  <!-- Left: Order Summary -->
+  <div class="summary-panel" >
+    <div class="container">
+  <div class="mission-banner">
+     <img src="assets/logo/SM-Logo-png.png" style="width: 10rem;">
+  </div>
+
+  <div class="payment-request">
+    <h2 class="national-bold">PAYMENT DETAILS</h2>
+    
+    <div class="customer-box">
+    <div class="billing" *ngIf="invoiceData">
+
+       <div class="row amount-details">
+        <span>Account Name</span>
+        <span>{{invoiceWithCCData.accountName}}</span>
+      </div>
+
+        <div class="row amount-details">
+        <span>Invoice Number</span>
+        <span>{{invoiceData.invoiceNumber}}</span>
+      </div>
+
+      <div class="row amount-details">
+        <span>Invoice Amount</span>
+        <span>{{invoiceData.balance | number:'1.2-2'}} {{invoiceData.currency}}</span>
+      </div>
+      <div *ngIf="invoiceWithCCData && invoiceWithCCData.CCEligible__c"  class="row amount-details">
+        <span>Credit Card Fee</span>
+        <span class="red">+ {{invoiceData.fee | number:'1.2-2'}} {{invoiceData.currency}}</span>
+      </div>
+
+      <div class="row total">
+        <span>Total <span *ngIf="invoiceWithCCData && invoiceWithCCData.CCEligible__c">(Including Credit Card Fee)</span></span>
+        <span class="total-amount">{{invoiceData.totalWithFee | number:'1.2-2'}} {{invoiceData.currency}}</span>
+      </div>
+    </div>
+    </div>
+
+  </div>
+</div>
+
+<div>
+<h4 class="note-label"> Note: </h4>
+       <div class="note" *ngIf=" invoiceWithCCData && invoiceWithCCData.CCEligible__c">
+            <p >1. Your Credit Card will be stored and a non-refundable <span class="national-bold">{{invoiceWithCCData.CCFee__c}}%</span> credit card fee will be added to your Invoice total.
+           You may opt to pay via ACH/Wire to avoid this fee. This fee includes all applicable taxes. A final invoice will be 
+          provided with the Credit Card receipt. A payment receipt will be automatically sent to the billing email address on file.</p>
+
+            <p>2.  Partial Payment of Invoice is not accepted. We accept Credit Card payments up 
+            to <span class="national-bold">50,000 USD </span>  (or the equivalent value in the currency of the invoice) and 
+            multiple cards are not permitted.</p>
+       </div> 
+
+        <div class="note" *ngIf=" invoiceWithCCData && !invoiceWithCCData.CCEligible__c">
+           <p> 1. Your Credit Card will be stored and charged for the above amount.</p>
+            <p>2. Partial Payment of Invoice is not accepted. We accept Credit Card payments up 
+            to <span class="national-bold">50,000 USD </span>  (or the equivalent value in the currency of the invoice) and 
+            multiple cards are not permitted.</p>
+       </div> 
+
+</div>
+  </div>
+
+  <!-- Right: Payment Form -->
+   
+<div class="extra-panel" id="zuora-payment-form" *ngIf="!paidInvioce"></div>
+  <div class="container-warning" *ngIf="paidInvioce">
+   <p class="national-regular">
+    Invoice balance is zero. No payment is required. If you believe you have an invoice with an open balance please contact our Collections Team at 
+    <a href="mailto:collections&#64;surveymonkey.com">collections&#64;surveymonkey.com</a> 
+    to get an updated payment link.
+  </p>
+  </div>
+</div>
+
+
